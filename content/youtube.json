@@ -1,40 +1,54 @@
 {
-  "diperbarui": "2026-12-12T09:30:55+00:00",
+  "diperbarui": "2026-12-13T04:22:33+00:00",
   "channel": {
     "nama": "Febry Coeg",
     "handle": "@FebryCoeg",
     "url": "https://www.youtube.com/@FebryCoeg",
     "avatar": "https://yt3.googleusercontent.com/4WiQ9gzrPvF03b1QvxA01q1vzPoWQqE85THmhWiGcKrWiMRixsszkRQZe3KgQkc5QYw29rCH4A=s160-c-k-c0x00ffffff-no-rj",
     "banner": "https://yt3.googleusercontent.com/91XOGsxZvNcR_D6pYXTuR0aotrnPtb2PPtTKJzalfxxcDx_sEKrvnGjX_AWzHNY9UHug5KgIBw=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
-    "subscriber": "",
-    "video": ""
+    "subscriber": "62.3K",
+    "video": "3.7K"
   },
   "video": [
     {
+      "id": "eh9gNig0m7k",
+      "judul": "HOW TO PLAY SCARLET GAMBIT - SILVER PALACE GUIDE",
+      "ditonton": "67",
+      "durasi": "18:09",
+      "tanggal": "2026-12-13T03:22:33+00:00"
+    },
+    {
+      "id": "1uCXLfxi4Uk",
+      "judul": "PEGASUS UPGRADE SYSTEM - SILVER PALACE",
+      "ditonton": "132",
+      "durasi": "5:12",
+      "tanggal": "2026-12-13T03:22:33+00:00"
+    },
+    {
       "id": "XtlrMjzeQbk",
       "judul": "BUILD SYSTEM GUIDE - SILVER PALACE",
-      "ditonton": "652",
+      "ditonton": "3.5K",
       "durasi": "10:28",
       "tanggal": "2026-12-12T06:30:55+00:00"
     },
     {
       "id": "79-yWBaeOQ4",
       "judul": "COMPLETE TIER LIST: 19 CHARACTERS - SILVER PALACE",
-      "ditonton": "4.2K",
+      "ditonton": "14K",
       "durasi": "19:09",
       "tanggal": "2026-12-12T02:30:55+00:00"
     },
     {
       "id": "zGUXlQCQFyk",
       "judul": "1.6 SPECIAL PROGRAM RECAP - NEVERNESS TO EVERNESS",
-      "ditonton": "4.9K",
+      "ditonton": "5K",
       "durasi": "11:02",
       "tanggal": "2026-12-09T14:58:01+00:00"
     },
     {
       "id": "qujRYVxBhak",
       "judul": "THIS IS INSANE IF THE QUALITY STAYS LIKE THIS - ANANTA",
-      "ditonton": "4.9K",
+      "ditonton": "5K",
       "durasi": "9:18",
       "tanggal": "2026-12-08T03:19:04+00:00"
     },
@@ -48,14 +62,14 @@
     {
       "id": "K_77T0U5IzQ",
       "judul": "SPECIAL PROGRAM LAUNCH SUMMARY - SILVER PALACE",
-      "ditonton": "8.9K",
+      "ditonton": "9.1K",
       "durasi": "22:02",
       "tanggal": "2026-12-05T15:27:07+00:00"
     },
     {
       "id": "mgf-zwldSp0",
       "judul": "THINGS TO KNOW BEFORE PLAYING SILVER PALACE",
-      "ditonton": "4.9K",
+      "ditonton": "5.1K",
       "durasi": "5:59",
       "tanggal": "2026-12-01T08:20:44+00:00"
     },
@@ -79,20 +93,6 @@
       "ditonton": "3.8K",
       "durasi": "7:16",
       "tanggal": "2026-11-27T02:26:11+00:00"
-    },
-    {
-      "id": "fWXrqLAEHWg",
-      "judul": "FINALLY THIS EVENT IS BACK!! - NEVERNESS TO EVERNESS",
-      "ditonton": "955",
-      "durasi": "3:44",
-      "tanggal": "2026-11-23T14:51:17+00:00"
-    },
-    {
-      "id": "TY3Cty37XG8",
-      "judul": "SERIOUSLY, WHO ELSE JUST FOUND THIS OUT? - NEVERNESS TO EVERNESS",
-      "ditonton": "5.7K",
-      "durasi": "3:33",
-      "tanggal": "2026-11-21T09:13:06+00:00"
     }
   ]
 }

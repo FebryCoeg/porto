@@ -1,61 +1,89 @@
 {
-  "diperbarui": "2026-12-13T21:29:07+00:00",
+  "diperbarui": "2026-12-14T13:59:02+00:00",
   "channel": {
     "nama": "Febry Coeg",
     "handle": "@FebryCoeg",
     "url": "https://www.youtube.com/@FebryCoeg",
     "avatar": "https://yt3.googleusercontent.com/4WiQ9gzrPvF03b1QvxA01q1vzPoWQqE85THmhWiGcKrWiMRixsszkRQZe3KgQkc5QYw29rCH4A=s160-c-k-c0x00ffffff-no-rj",
     "banner": "https://yt3.googleusercontent.com/91XOGsxZvNcR_D6pYXTuR0aotrnPtb2PPtTKJzalfxxcDx_sEKrvnGjX_AWzHNY9UHug5KgIBw=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
-    "subscriber": "62.4K",
-    "video": "3.7K"
+    "subscriber": "",
+    "video": ""
   },
   "video": [
     {
+      "id": "26xwUPQmZYA",
+      "judul": "REKOMENDASI 5  TEAM TERBAIK - SILVER PALACE",
+      "ditonton": "76",
+      "durasi": "14:11",
+      "tanggal": "2026-12-14T13:33:02+00:00"
+    },
+    {
+      "id": "k7INsbr7pS8",
+      "judul": "TINSLEY BUILD GUIDE - SILVER PALACE",
+      "ditonton": "582",
+      "durasi": "12:16",
+      "tanggal": "2026-12-14T08:59:02+00:00"
+    },
+    {
+      "id": "9IQkltvs94Q",
+      "judul": "DETECTIVE BUILD GUIDE - SILVER PALACE",
+      "ditonton": "3.1K",
+      "durasi": "11:29",
+      "tanggal": "2026-12-14T05:59:02+00:00"
+    },
+    {
+      "id": "JAjvkmOa4no",
+      "judul": "CINDERELLA BUILD GUIDE - SILVER PALACE",
+      "ditonton": "944",
+      "durasi": "12:24",
+      "tanggal": "2026-12-14T03:59:02+00:00"
+    },
+    {
       "id": "OazVd3ph9vg",
       "judul": "NITSA & ELLIE PRE-ANALYSIS KIT - NEVERNESS TO EVERNESS",
-      "ditonton": "1.1K",
+      "ditonton": "1.8K",
       "durasi": "6:43",
       "tanggal": "2026-12-13T12:29:07+00:00"
     },
     {
       "id": "1i57lka73lk",
       "judul": "CHARACTER STANDARD YANG HARUS KAMU AMBIL DI AWAL - SILVER PALACE",
-      "ditonton": "10K",
+      "ditonton": "21K",
       "durasi": "7:21",
       "tanggal": "2026-12-13T08:29:07+00:00"
     },
     {
       "id": "eh9gNig0m7k",
       "judul": "HOW TO PLAY SCARLET GAMBIT - SILVER PALACE GUIDE",
-      "ditonton": "2.6K",
+      "ditonton": "3.5K",
       "durasi": "18:09",
       "tanggal": "2026-12-13T03:22:33+00:00"
     },
     {
       "id": "1uCXLfxi4Uk",
       "judul": "PEGASUS UPGRADE SYSTEM - SILVER PALACE",
-      "ditonton": "2K",
+      "ditonton": "2.3K",
       "durasi": "5:12",
       "tanggal": "2026-12-13T03:22:33+00:00"
     },
     {
       "id": "XtlrMjzeQbk",
       "judul": "BUILD SYSTEM GUIDE - SILVER PALACE",
-      "ditonton": "6.6K",
+      "ditonton": "8.7K",
       "durasi": "10:28",
       "tanggal": "2026-12-12T06:30:55+00:00"
     },
     {
       "id": "79-yWBaeOQ4",
       "judul": "COMPLETE TIER LIST: 19 CHARACTERS - SILVER PALACE",
-      "ditonton": "27K",
+      "ditonton": "34K",
       "durasi": "19:09",
       "tanggal": "2026-12-12T02:30:55+00:00"
     },
     {
       "id": "zGUXlQCQFyk",
       "judul": "1.6 SPECIAL PROGRAM RECAP - NEVERNESS TO EVERNESS",
-      "ditonton": "5.1K",
+      "ditonton": "5.2K",
       "durasi": "11:02",
       "tanggal": "2026-12-09T14:58:01+00:00"
     },
@@ -65,34 +93,6 @@
       "ditonton": "5.1K",
       "durasi": "9:18",
       "tanggal": "2026-12-08T03:19:04+00:00"
-    },
-    {
-      "id": "XZLIQVnvhUw",
-      "judul": "EXE A6 T5 VS AKANE A6 T5 - NEVERNESS TO EVERNESS",
-      "ditonton": "1.7K",
-      "durasi": "4:18",
-      "tanggal": "2026-12-06T06:31:42+00:00"
-    },
-    {
-      "id": "K_77T0U5IzQ",
-      "judul": "SPECIAL PROGRAM LAUNCH SUMMARY - SILVER PALACE",
-      "ditonton": "9.3K",
-      "durasi": "22:02",
-      "tanggal": "2026-12-05T15:27:07+00:00"
-    },
-    {
-      "id": "mgf-zwldSp0",
-      "judul": "THINGS TO KNOW BEFORE PLAYING SILVER PALACE",
-      "ditonton": "5.5K",
-      "durasi": "5:59",
-      "tanggal": "2026-12-01T08:20:44+00:00"
-    },
-    {
-      "id": "y3Zh1yXKdMQ",
-      "judul": "TYCOON'S DECK EVENT GUIDE - NEVERNESS TO EVERNESS",
-      "ditonton": "3.8K",
-      "durasi": "23:50",
-      "tanggal": "2026-11-30T06:15:25+00:00"
     }
   ]
 }

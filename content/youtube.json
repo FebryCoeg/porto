@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-12-17T05:48:20+00:00",
+  "diperbarui": "2026-12-17T12:58:40+00:00",
   "channel": {
     "nama": "Febry Coeg",
     "handle": "@FebryCoeg",
@@ -11,16 +11,23 @@
   },
   "video": [
     {
+      "id": "PXyOPAjQ99s",
+      "judul": "CARA DAPETIN EPIPHANY - SILVER PALACE",
+      "ditonton": "1.3K",
+      "durasi": "4:12",
+      "tanggal": "2026-12-17T09:58:40+00:00"
+    },
+    {
       "id": "26xwUPQmZYA",
       "judul": "REKOMENDASI 5  TEAM TERBAIK - SILVER PALACE",
-      "ditonton": "23K",
+      "ditonton": "24K",
       "durasi": "14:11",
       "tanggal": "2026-12-14T13:33:02+00:00"
     },
     {
       "id": "k7INsbr7pS8",
       "judul": "TINSLEY BUILD GUIDE - SILVER PALACE",
-      "ditonton": "3.6K",
+      "ditonton": "3.8K",
       "durasi": "12:16",
       "tanggal": "2026-12-14T08:59:02+00:00"
     },
@@ -34,7 +41,7 @@
     {
       "id": "JAjvkmOa4no",
       "judul": "CINDERELLA BUILD GUIDE - SILVER PALACE",
-      "ditonton": "8.1K",
+      "ditonton": "9.1K",
       "durasi": "12:24",
       "tanggal": "2026-12-14T03:59:02+00:00"
     },
@@ -55,7 +62,7 @@
     {
       "id": "eh9gNig0m7k",
       "judul": "HOW TO PLAY SCARLET GAMBIT - SILVER PALACE GUIDE",
-      "ditonton": "7.9K",
+      "ditonton": "8.4K",
       "durasi": "18:09",
       "tanggal": "2026-12-13T03:22:33+00:00"
     },
@@ -86,13 +93,6 @@
       "ditonton": "5.3K",
       "durasi": "11:02",
       "tanggal": "2026-12-09T14:58:01+00:00"
-    },
-    {
-      "id": "qujRYVxBhak",
-      "judul": "THIS IS INSANE IF THE QUALITY STAYS LIKE THIS - ANANTA",
-      "ditonton": "5.2K",
-      "durasi": "9:18",
-      "tanggal": "2026-12-08T03:19:04+00:00"
     }
   ]
 }

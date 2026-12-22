@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-12-22T00:31:51+00:00",
+  "diperbarui": "2026-12-22T13:57:11+00:00",
   "channel": {
     "nama": "Febry Coeg",
     "handle": "@FebryCoeg",
@@ -11,23 +11,37 @@
   },
   "video": [
     {
+      "id": "hJfyNBtbexM",
+      "judul": "FINALLY RELEASED!! COMPLETE NITSA BUILD GUIDE - NEVERNESS TO EVERNESS",
+      "ditonton": "318",
+      "durasi": "12:01",
+      "tanggal": "2026-12-22T12:57:11+00:00"
+    },
+    {
+      "id": "Te3ocZ3oI1E",
+      "judul": "YOU NOW NEED 3 TEAMS FOR PTR - NEVERNESS TO EVERNESS",
+      "ditonton": "1.5K",
+      "durasi": "8:10",
+      "tanggal": "2026-12-22T05:57:11+00:00"
+    },
+    {
       "id": "C-qg-WxGNlc",
       "judul": "Free 5-Star Selector Guide - Silver Palace",
-      "ditonton": "25K",
+      "ditonton": "26K",
       "durasi": "8:02",
       "tanggal": "2026-12-19T09:59:43+00:00"
     },
     {
       "id": "M-PSykQq_QI",
       "judul": "1.6 NEW VEHICLE REVIEW - NEVERNESS TO EVERNESS",
-      "ditonton": "5.5K",
+      "ditonton": "6K",
       "durasi": "11:15",
       "tanggal": "2026-12-18T13:56:53+00:00"
     },
     {
       "id": "130-tflayhg",
       "judul": "NITSA REVIEW | ARE YOU PULLING? - NEVERNESS TO EVERNESS",
-      "ditonton": "4.8K",
+      "ditonton": "4.9K",
       "durasi": "8:36",
       "tanggal": "2026-12-18T08:40:30+00:00"
     },
@@ -48,14 +62,14 @@
     {
       "id": "26xwUPQmZYA",
       "judul": "REKOMENDASI 5  TEAM TERBAIK - SILVER PALACE",
-      "ditonton": "35K",
+      "ditonton": "36K",
       "durasi": "14:11",
       "tanggal": "2026-12-14T13:33:02+00:00"
     },
     {
       "id": "k7INsbr7pS8",
       "judul": "TINSLEY BUILD GUIDE - SILVER PALACE",
-      "ditonton": "7K",
+      "ditonton": "7.3K",
       "durasi": "12:16",
       "tanggal": "2026-12-14T08:59:02+00:00"
     },
@@ -69,7 +83,7 @@
     {
       "id": "JAjvkmOa4no",
       "judul": "CINDERELLA BUILD GUIDE - SILVER PALACE",
-      "ditonton": "19K",
+      "ditonton": "20K",
       "durasi": "12:24",
       "tanggal": "2026-12-14T03:59:02+00:00"
     },
@@ -79,20 +93,6 @@
       "ditonton": "2.5K",
       "durasi": "6:43",
       "tanggal": "2026-12-13T12:29:07+00:00"
-    },
-    {
-      "id": "1i57lka73lk",
-      "judul": "CHARACTER STANDARD YANG HARUS KAMU AMBIL DI AWAL - SILVER PALACE",
-      "ditonton": "30K",
-      "durasi": "7:21",
-      "tanggal": "2026-12-13T08:29:07+00:00"
-    },
-    {
-      "id": "eh9gNig0m7k",
-      "judul": "HOW TO PLAY SCARLET GAMBIT - SILVER PALACE GUIDE",
-      "ditonton": "16K",
-      "durasi": "18:09",
-      "tanggal": "2026-12-13T03:22:33+00:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-12-22T23:03:17+00:00",
+  "diperbarui": "2026-12-23T05:57:30+00:00",
   "channel": {
     "nama": "Febry Coeg",
     "handle": "@FebryCoeg",
@@ -11,16 +11,23 @@
   },
   "video": [
     {
+      "id": "GydsmVrLmMg",
+      "judul": "ANOMALY RUMBLE | INI SIH SERUH CUY - NEVERNESS TO EVERNESS",
+      "ditonton": "20",
+      "durasi": "19:11",
+      "tanggal": "2026-12-23T05:42:30+00:00"
+    },
+    {
       "id": "hJfyNBtbexM",
       "judul": "FINALLY RELEASED!! COMPLETE NITSA BUILD GUIDE - NEVERNESS TO EVERNESS",
-      "ditonton": "1.9K",
+      "ditonton": "2.7K",
       "durasi": "12:01",
       "tanggal": "2026-12-22T12:57:11+00:00"
     },
     {
       "id": "Te3ocZ3oI1E",
       "judul": "YOU NOW NEED 3 TEAMS FOR PTR - NEVERNESS TO EVERNESS",
-      "ditonton": "1.8K",
+      "ditonton": "2K",
       "durasi": "8:10",
       "tanggal": "2026-12-22T05:57:11+00:00"
     },
@@ -34,7 +41,7 @@
     {
       "id": "M-PSykQq_QI",
       "judul": "1.6 NEW VEHICLE REVIEW - NEVERNESS TO EVERNESS",
-      "ditonton": "6.4K",
+      "ditonton": "6.8K",
       "durasi": "11:15",
       "tanggal": "2026-12-18T13:56:53+00:00"
     },
@@ -55,7 +62,7 @@
     {
       "id": "PXyOPAjQ99s",
       "judul": "HOW TO GET EPIPHANY - SILVER PALACE",
-      "ditonton": "13K",
+      "ditonton": "14K",
       "durasi": "4:12",
       "tanggal": "2026-12-17T09:58:40+00:00"
     },
@@ -69,7 +76,7 @@
     {
       "id": "k7INsbr7pS8",
       "judul": "TINSLEY BUILD GUIDE - SILVER PALACE",
-      "ditonton": "7.5K",
+      "ditonton": "7.6K",
       "durasi": "12:16",
       "tanggal": "2026-12-14T08:59:02+00:00"
     },
@@ -86,13 +93,6 @@
       "ditonton": "21K",
       "durasi": "12:24",
       "tanggal": "2026-12-14T03:59:02+00:00"
-    },
-    {
-      "id": "OazVd3ph9vg",
-      "judul": "NITSA & ELLIE PRE-ANALYSIS KIT - NEVERNESS TO EVERNESS",
-      "ditonton": "2.5K",
-      "durasi": "6:43",
-      "tanggal": "2026-12-13T12:29:07+00:00"
     }
   ]
 }
